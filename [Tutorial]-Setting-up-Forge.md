@@ -54,6 +54,6 @@ Bare in mind that I am using Windows 8.1 for these tutorials so the Windows layo
 
 If you are still having problems or are sure your problem isn't related to your Java installation or environment variable then I recommend running each parameter separately in the command line as such:
 
-**1.** xxxx > gradlew setupDecompWorkspace
-**2.** xxxx > gradlew --refresh-dependencies
-**3.** xxxx > gradlew eclipse
+xxxx > gradlew setupDecompWorkspace
+xxxx > gradlew --refresh-dependencies
+xxxx > gradlew eclipse
