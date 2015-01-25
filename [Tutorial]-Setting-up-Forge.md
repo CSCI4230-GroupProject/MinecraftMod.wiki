@@ -57,4 +57,3 @@ If you are still having problems or are sure your problem isn't related to your 
 **1.** xxxx > gradlew setupDecompWorkspace
 **2.** xxxx > gradlew --refresh-dependencies
 **3.** xxxx > gradlew eclipse
-
