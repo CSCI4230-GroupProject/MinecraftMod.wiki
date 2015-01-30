@@ -7,4 +7,27 @@
 **3.** Right click on your newly created package and create a new class this will be your main class file.
 
 **4.** Add the following line of code above the `public class ____` line.  
+  
 `@Mod(modid = Reference.MODID, name = Reference.NAME, version = Reference.VERSION)`
+
+Eclipse will give you a bunch of errors at this point. Ignore any errors relating to Reference we'll create that file in a moment. Press Ctrl-Shift-O and import anything that seems relevant.
+
+**5.** Add the following lines of code inside your class.  
+  
+`@Mod.EventHandler
+	public void preInit(FMLPreInitializationEvent event)
+	{
+
+	}
+	
+	@Mod.EventHandler
+	public void Init(FMLInitializationEvent event)
+	{
+
+	}
+	
+	@Mod.EventHandler
+	public void postInit(FMLPostInitializationEvent event)
+	{
+		
+	}` 
