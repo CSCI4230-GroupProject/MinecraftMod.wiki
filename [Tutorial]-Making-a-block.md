@@ -6,5 +6,5 @@
 
 **3.** Right click on your newly created package and create a new class this will be your main class file.
 
-**4.** Add the following line of code above the "public class ____" line.
+**4.** Add the following line of code above the "public class ____" line.  
 `@Mod(modid = Reference.MODID, name = Reference.NAME, version = Reference.VERSION)`
