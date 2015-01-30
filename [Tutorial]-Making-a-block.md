@@ -14,7 +14,7 @@ Eclipse will give you a bunch of errors at this point. Ignore any errors relatin
 
 **5.** Add the following lines of code inside your class.  
   
-        `@Mod.EventHandler
+       `@Mod.EventHandler
 	public void preInit(FMLPreInitializationEvent event)
 	{
 
