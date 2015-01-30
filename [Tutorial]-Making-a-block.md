@@ -36,8 +36,11 @@ Eclipse will give you a bunch of errors at this point. Ignore any errors relatin
 
 Import anything that needs to be imported.   
 If you're wondering what those methods are for:  
+  
 _preInit_ creates all your blocks, items, etc.  
   
 _init_ registers recipes for example, as well as a few other things.  
   
-_postInit_ handles interaction with other mods for example.
+_postInit_ handles interaction with other mods for example.  
+
+**6.** Create a new package. Name it whatever your existing package is named and add _.help_ to the end.
