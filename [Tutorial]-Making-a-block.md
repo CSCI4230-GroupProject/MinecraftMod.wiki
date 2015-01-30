@@ -14,22 +14,20 @@ Eclipse will give you a bunch of errors at this point. Ignore any errors relatin
 
 **5.** Add the following lines of code inside your class.  
   
-`  
-        @Mod.EventHandler
-	public void preInit(FMLPreInitializationEvent event)
-	{
+        `@Mod.EventHandler`
+	`public void preInit(FMLPreInitializationEvent event)`
+	`{`
 
-	}
+	`}`
 	
-	@Mod.EventHandler
-	public void Init(FMLInitializationEvent event)
-	{
+	`@Mod.EventHandler`
+	`public void Init(FMLInitializationEvent event)`
+	`{`
 
-	}
+	`}`
 	
-	@Mod.EventHandler
-	public void postInit(FMLPostInitializationEvent event)
-	{
+	`@Mod.EventHandler`
+	`public void postInit(FMLPostInitializationEvent event)`
+	`{`
 		
-	}
-` 
+	`}`
