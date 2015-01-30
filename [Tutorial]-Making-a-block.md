@@ -1,5 +1,7 @@
 # Making a Basic Block
 
+## Setting up your Main file
+
 **1.** Open up the src/main/java folder, and you’ll find an example mod package. Go ahead and delete that package.
 
 **2.** Right click the src/main/java folder, and create a new Package. Minecraft modding convention is to name it your email address followed by the name of the mod. It doesn't matter as much for this but you might as well get used to the naming conventions. For example I would name my package gmail.carlosparrilla32.com.modname
