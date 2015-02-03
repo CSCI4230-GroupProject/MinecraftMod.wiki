@@ -67,4 +67,15 @@ Your MODID **must** be all lowercase or you'll run into problems later on. _NAME
 
 **3.** Add the following line of code to your class:  
   
-`public static Block _titaniumOre_ = new _BlockTitaniumOre()_;`.
+`public static Block titaniumOre = new BlockTitaniumOre();`.
+
+Change _titaniumOre_ and _BlockTitaniumOre_ to whatever you want to call your block. Note that this is not what your block will be called in game. We'll set that up later.
+
+**4.** _Ctrl-Shit-O_ to import anything that needs to be imported. At this point the only error you should be getting is due to _BlockTitaniumOre_ which we'll get around to creating in a bit.
+
+**5.** Add the following method to your class:
+
+    public static void init()
+    {
+        RegisterHelper.registerBlock(titaniumOre);
+    }
