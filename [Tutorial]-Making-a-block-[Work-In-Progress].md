@@ -83,7 +83,7 @@ Change _titaniumOre_ and _BlockTitaniumOre_ to whatever you want to call your bl
 
 Ignore the error on _RegisterHelper_ we will create that class in the next step.
 
-**6.** Create a new class in your _.help_ package and call it RegisterHelper.
+**6.** Create a new class in your _.help_ package and call it _RegisterHelper_.
 
 **7.** Add the following code to your class:
 
@@ -104,7 +104,7 @@ As usual import anything that needs to be imported.
 
 **8.** Create a new package and add _.blocks_ to the end of the name.
 
-**9.** Create a new class and call it BlockTitaniumOre or whatever you called it in step 3.
+**9.** Create a new class and call it _BlockTitaniumOre_ or whatever you called it in step 3.
 
 **10.** Add the following lines of code:
 
@@ -121,7 +121,7 @@ Import anything that needs to be imported.
 
 **11.** Add the following line of code in your main class' _preInit_ method:
 
-`ModBlocks.init();'
+`ModBlocks.init();`
 
 Go back and import to get rid of any errors.
 
@@ -133,7 +133,7 @@ At this point you should be error free and your block should be in the game albe
 
 **1.** You'll need to make a texture it needs to be 16x16 and a **png** file. I recommend **Gimp** for making textures it is a free Photoshop alternative. You could even use paint if you wanted to.
 
-**2.** Navigate to your Forge folder go to src, main, resources, create a new folder called _assets_, in there create another folder called whatever your _MODID_ is, inside here create another folder called _textures_, in here create two more folders call them _items_ and _blocks_.
+**2.** Navigate to your Forge folder go to _src_, _main_, _resources_, create a new folder called _assets_, in there create another folder called whatever your _MODID_ is, inside here create another folder called _textures_, in here create two more folders call them _items_ and _blocks_.
 
 **3.** Put your texture in the appropriate folder. (blocks in our case)
 
