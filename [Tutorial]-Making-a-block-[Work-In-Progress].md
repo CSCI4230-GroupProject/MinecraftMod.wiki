@@ -79,3 +79,50 @@ Change _titaniumOre_ and _BlockTitaniumOre_ to whatever you want to call your bl
     {
         RegisterHelper.registerBlock(titaniumOre);
     }
+
+Ignore the error on _RegisterHelper_ we will create that class in the next step.
+
+**6.** Create a new class in your _.help_ package and call it RegisterHelper.
+
+**7.** Add the following code to your class:
+
+    public class RegisterHelper
+    {
+	public static void registerBlock(Block block)
+	{
+		GameRegistry.registerBlock(block, Reference.MODID + block.getUnlocalizedName().substring(5));
+	}
+
+	public static void registerItem(Item item)
+	{
+		GameRegistry.registerItem(item, Reference.MODID + item.getUnlocalizedName().substring(5));
+	}
+    }
+
+As usual import anything that needs to be imported.
+
+**8.** Create a new package and add _.blocks_ to the end of the name.
+
+**9.** Create a new class and call it BlockTitaniumOre or whatever you called it in step 3.
+
+**10.** Add the following lines of code:
+
+    public class BlockTitaniumOre extends Block
+    {
+        public BlockTitaniumOre()
+        {
+                super(Material.iron);
+                setCreativeTab(CreativeTabs.tabBlock);
+        }
+    }
+
+Import anything that needs to be imported.
+
+**11.** Add the following line of code in your main class' _preInit_ method:
+
+`ModBlocks.init();`
+
+
+
+
+
