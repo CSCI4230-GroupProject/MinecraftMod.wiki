@@ -14,7 +14,7 @@
 
 Eclipse will give you a bunch of errors at this point. Ignore any errors relating to Reference we'll create that file in a moment. Press Ctrl-Shift-O and import anything that seems relevant.
 
-**5.** Add the following lines of code inside your class.    
+**5.** Add the following lines of code inside your class:  
   
     @Mod.EventHandler
     public void preInit(FMLPreInitializationEvent event)
@@ -43,4 +43,13 @@ _init_ registers recipes for example, as well as a few other things.
   
 _postInit_ handles interaction with other mods for example.  
 
-**6.** Create a new package. Name it whatever your existing package is named and add _.help_ to the end.
+**6.** Create a new package. Name it whatever your existing package is named and add _.help_ to the end.  
+
+**7.** Right click on the newly created package and create a new class. Name it _Reference_.
+
+**8.** Add the following lines of code inside your class replacing the stuff in italics with your information:
+
+    public static final String MODID = "_yourModID_";
+    public static final String NAME = "_yourModName_";
+    public static final String VERSION = "_yourModVersion_";
+
