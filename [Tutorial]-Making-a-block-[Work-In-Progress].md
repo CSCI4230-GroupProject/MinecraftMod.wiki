@@ -58,6 +58,7 @@ Your MODID **must** be all lowercase or you'll run into problems later on. _NAME
 
 **9.** Go back to your main class and import the newly created _Reference_ class. At this point you should no longer be getting any errors and should be ready to make a block.
 
+***
 
 ## Making A Basic Block
 
@@ -120,8 +121,12 @@ Import anything that needs to be imported.
 
 **11.** Add the following line of code in your main class' _preInit_ method:
 
-`ModBlocks.init();
+`ModBlocks.init();'
 
-`Go back and import to get rid of any errors.
+Go back and import to get rid of any errors.
 
 At this point you should be error free and your block should be in the game albeit texture less. Hit run Minecraft should start up load up a new world in creative mode, open up your inventory and either search for your block or scroll through the block tab. Either way you should find it. It'll have a weird name and a pink and black pattern. We'll add a texture and give it an in game name in the next section.
+
+***
+
+## Giving your Block a Texture and Localized Name
