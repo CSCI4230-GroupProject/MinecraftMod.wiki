@@ -61,4 +61,10 @@ Your MODID **must** be all lowercase or you'll run into problems later on. _NAME
 
 ## Making A Basic Block
 
-**1.**
+**1.** Create a new package, name it just like your other packages and add _.init_ to the end.
+
+**2.** Create a new class inside that package and call it _ModBlocks_.
+
+**3.** Add the following line of code to your class:  
+  
+`public static Block _titaniumOre_ = new _BlockTitaniumOre()_;`.
