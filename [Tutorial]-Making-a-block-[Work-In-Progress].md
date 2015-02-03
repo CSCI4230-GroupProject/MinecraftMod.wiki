@@ -12,7 +12,7 @@
   
 `@Mod(modid = Reference.MODID, name = Reference.NAME, version = Reference.VERSION)`
 
-Eclipse will give you a bunch of errors at this point. Ignore any errors relating to Reference we'll create that file in a moment. Press Ctrl-Shift-O and import anything that seems relevant.
+Eclipse will give you a bunch of errors at this point. Ignore any errors relating to Reference we'll create that file in a moment. Press _Ctrl-Shift-O_ and import anything that seems relevant.
 
 **5.** Add the following lines of code inside your class:  
   
@@ -120,9 +120,8 @@ Import anything that needs to be imported.
 
 **11.** Add the following line of code in your main class' _preInit_ method:
 
-`ModBlocks.init();`
+`ModBlocks.init();
 
+`Go back and import to get rid of any errors.
 
-
-
-
+At this point you should be error free and your block should be in the game albeit texture less. Hit run Minecraft should start up load up a new world in creative mode, open up your inventory and either search for your block or scroll through the block tab. Either way you should find it. It'll have a weird name and a pink and black pattern. We'll add a texture and give it an in game name in the next section.
