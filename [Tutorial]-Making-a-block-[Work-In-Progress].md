@@ -125,8 +125,20 @@ Import anything that needs to be imported.
 
 Go back and import to get rid of any errors.
 
-At this point you should be error free and your block should be in the game albeit texture less. Hit run Minecraft should start up load up a new world in creative mode, open up your inventory and either search for your block or scroll through the block tab. Either way you should find it. It'll have a weird name and a pink and black pattern. We'll add a texture and give it an in game name in the next section.
+At this point you should be error free and your block should be in the game albeit texture less. Hit run Minecraft should start up load up a new world in creative mode, open up your inventory and either search for your block or scroll through the block tab. Either way you should find it. It'll have a weird name and a pink and black pattern. We'll go over adding textures to your blocks in the next section. Giving it an in game name will be covered in a separate tutorial.
 
 ***
 
-## Giving your Block a Texture and Localized Name
+## Giving your Block a Texture
+
+**1.** You'll need to make a texture it needs to be 16x16 and a **png** file. I recommend **Gimp** for making textures it is a free Photoshop alternative. You could even use paint if you wanted to.
+
+**2.** Navigate to your Forge folder go to src, main, resources, create a new folder called _assets_, in there create another folder called whatever your _MODID_ is, inside here create another folder called _textures_, in here create two more folders call them _items_ and _blocks_.
+
+**3.** Put your texture in the appropriate folder. (blocks in our case)
+
+**4.** Add the following line of code your _BlockTitaniumOre_ (or whatever you called it) class:
+
+`setBlockTextureName(Reference.MODID + ":" + "textureName");`
+
+That's it! Load up Minecraft and your block should now have a texture.
