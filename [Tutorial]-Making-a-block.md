@@ -131,7 +131,7 @@ At this point you should be error free and your block should be in the game albe
 
 ## Giving your Block a Texture
 
-**1.** You'll need to make a texture it needs to be 16x16 and a **png** file. I recommend **Gimp** for making textures it is a free Photoshop alternative. You could even use paint if you wanted to.
+**1.** You'll need to make a texture it needs to be 16x16 and a **png** file. I recommend **Gimp** for making textures it is a free Photoshop alternative. You could even use paint if you wanted to. I've uploaded a sample texture to the repository if you don't feel like making your own texture for this tutorial.
 
 **2.** Navigate to your Forge folder go to _src_, _main_, _resources_, create a new folder called _assets_, in there create another folder called whatever your _MODID_ is, inside here create another folder called _textures_, in here create two more folders call them _items_ and _blocks_.
 
