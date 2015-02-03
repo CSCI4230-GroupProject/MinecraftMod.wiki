@@ -47,9 +47,18 @@ _postInit_ handles interaction with other mods for example.
 
 **7.** Right click on the newly created package and create a new class. Name it _Reference_.
 
-**8.** Add the following lines of code inside your class replacing the stuff in italics with your information:
+**8.** Add the following lines of code inside your class:
 
-    public static final String MODID = "_yourModID_";
-    public static final String NAME = "_yourModName_";
-    public static final String VERSION = "_yourModVersion_";
+    public static final String MODID = "yourModID";
+    public static final String NAME = "yourModName";
+    public static final String VERSION = "yourModVersion";
 
+
+Your MODID **must** be all lowercase or you'll run into problems later on. _NAME_ and _VERSION_ are pretty self explanatory you can pretty much put anything here.
+
+**9.** Go back to your main class and import the newly created _Reference_ class. At this point you should no longer be getting any errors and should be ready to make a block.
+
+
+## Making A Basic Block
+
+**1.**
