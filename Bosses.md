@@ -8,10 +8,10 @@
 **5. Abilities:** Greater bling player, Set dawn, Set night, Greater leap  
 **6. AI:** [NOFLEE] [AGGRESSIVE] [CRITICAL]  
     Blind player on health mod 10 for 10 seconds, set dawn on 75% heath,  
-    set night on 50% health, on 50% enter critical mode
-    critical mode: immune to negative status effects moves 2x as faster, 	consumes ater and non-stone blocks around player
-7. Difficulty: 6
-8. Gloves of Tyr Duarven Chainmail Gungnir
+    set night on 50% health, on 50% enter critical mode  
+    critical mode: immune to negative status effects moves 2x as faster, consumes water and non-stone blocks around player
+**7. Difficulty:** 6
+**8. Drops:** Gloves of Tyr Duarven Chainmail Gungnir
 
 -if you can get on top of bosss
 max height: 20      max width: 5
