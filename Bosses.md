@@ -10,7 +10,7 @@
     Blind player on health mod 10 for 10 seconds, set dawn on 75% heath,  
     set night on 50% health, on 50% enter critical mode  
     critical mode: immune to negative status effects moves 2x as faster, consumes water and non-stone blocks around player
-**7. Difficulty:** 6
+**7. Difficulty:** 6  
 **8. Drops:** Gloves of Tyr Duarven Chainmail Gungnir
 
 -if you can get on top of bosss
