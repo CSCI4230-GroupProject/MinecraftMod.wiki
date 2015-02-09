@@ -39,21 +39,25 @@
 	[AGRO: nest] [AGRO: eggs] fast weak spot: wing if damaged, cant fly  
 **7. Difficulty:** 8   
 
-Boss 4: Nether boss (snake, worm) 
-1. Bone 
-2. 9x9x23
-3. some flesh horn, spikes,
-4. Nether
-5. ADDs (wither) kill in 1/2 hits, teleport(lava), lava goes up after 10 sec
-6. super AGRO all the time, only spawns after E2
-	Critical: 30% telaport to main lava ocean
-7. 10
+***
 
-Boss E2: worm like (Catipilliar )
-1. Bug type stuff
-2. 9x9x23
-3. little legs
-4. Forsts, swamp
-5. purple liquid, slow, soul sand trail
-6. flee, eat trees for health, never AGRO
-7. 2
+## Boss 4: Nether boss (snake, worm) 
+**1. Composition:** Bone   
+**2. Size:** 9x9x23  
+**3. Shape:** some flesh horn, spikes,  
+**4. Biome:** Nether  
+**5. Abilities:** ADDs (wither) kill in 1/2 hits, teleport(lava), lava goes up after 10 sec  
+**6. AI:** super AGRO all the time, only spawns after E2  
+	**Critical Mode:** 30% teleport to main lava ocean  
+**7. Difficulty:** 10  
+
+***
+
+## Boss E2: worm like (Catipilliar )
+**1. Composition:** Bug type stuff  
+**2. Size:** 9x9x23   
+**3. Shape:** little legs  
+**4. Biome:** Forsts, swamp  
+**5. Abilities:** purple liquid, slow, soul sand trail  
+**6. AI:** flee, eat trees for health, never AGRO  
+**7. Difficulty:** 2  
