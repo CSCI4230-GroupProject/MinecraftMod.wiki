@@ -29,15 +29,15 @@
 ***
 
 ## Boss 3: Raptor (nest with rewar-lava)
-**1. Composition**: Hot Bird
-**2. Size:** feet 2-3x2x2
-**3. Shape:** 2 wings, 2 claws, short beak
-**4. Biome:** 8 chunks, one nest (lave, surface magma pits)
-**5. Abilities:** Drop egg bombs, picks up player & drops
-	**Critical mode:** flaps wings and makes fire breath
-**6. AI:** [FLEE] [CRITICAL] [AGRESSIVE: high] [AGRO: low, if has food] 
-	[AGRO: nest] [AGRO: eggs] fast weak spot: wing if damaged, cant fly
-**7. Difficulty:** 8 
+**1. Composition**: Hot Bird  
+**2. Size:** feet 2-3x2x2  
+**3. Shape:** 2 wings, 2 claws, short beak  
+**4. Biome:** 8 chunks, one nest (lave, surface magma pits)    
+**5. Abilities:** Drop egg bombs, picks up player & drops  
+	**Critical mode:** flaps wings and makes fire breath  
+**6. AI:** [FLEE] [CRITICAL] [AGRESSIVE: high] [AGRO: low, if has food]   
+	[AGRO: nest] [AGRO: eggs] fast weak spot: wing if damaged, cant fly  
+**7. Difficulty:** 8   
 
 Boss 4: Nether boss (snake, worm) 
 1. Bone 
