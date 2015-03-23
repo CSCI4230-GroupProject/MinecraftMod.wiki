@@ -15,25 +15,39 @@
 **Mod**
 
 •	SE - This class creates the instance of the entity and start to register each new thing (SE is how we will name this mod for now).
+
 **Loader**
 
 •	Load – holds preInit, Init, postInit. These call to the mod and load the registers
 
 
+***
+
 
 Packages are the ones in bold:
 
 •	Register
+
 •	Entity	
+
 •	Mod
+
 •	Loader
+
+***
 
 Classes are under packages:
 
 •	Reference
+
 •	RegisterHelper
+
 •	EntityName
+
 •	ModelName	
+
 •	RenderName
+
 •	SE
+
 •	Load
